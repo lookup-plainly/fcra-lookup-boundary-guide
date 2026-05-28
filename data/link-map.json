@@ -1,0 +1,29 @@
+{
+  "website": [
+    {
+      "url": "https://www.lookupplainly.com/people-search",
+      "anchor": "people-search limits on Lookup Plainly",
+      "path": "/people-search"
+    },
+    {
+      "url": "https://www.lookupplainly.com/what-is-fcra",
+      "anchor": "FCRA basics on Lookup Plainly",
+      "path": "/what-is-fcra"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/lookup-plainly/lookup-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/lookup-plainly/people-search-directory-limits",
+      "anchor": "people-search-directory-limits"
+    },
+    {
+      "url": "https://github.com/lookup-plainly/phone-lookup-safety-map",
+      "anchor": "phone-lookup-safety-map"
+    }
+  ],
+  "official": []
+}
